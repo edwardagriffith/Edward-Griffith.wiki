@@ -1,0 +1,1 @@
+Looking back at the lab I can see that I made some simple mistakes, but for the most of it the lab wasn’t too bad, except for that I'm still a little confused on decimal and binary numbers. The little games at the end were extremely hard. If anyone actually finished both I would be surprised.
