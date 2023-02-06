@@ -1,0 +1,1 @@
+In this lab thru simulations I was able to see the stress level of the CPU & Motherboard. it was very fascinating to me to be able to see the % of work the CPU was doing to get the tasks done and how quickly it can change. Over all I think I did the Lab properly with a good understanding of it.
