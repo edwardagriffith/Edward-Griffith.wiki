@@ -1,0 +1,1 @@
+In this lab I was able to see what goes on in a CPU. the very basics at least. the lab over all was a confusing at the beginning but at the end it wasn't to terrible, and was starting to make sense I'm clad the computer does this math and not the user every time.
