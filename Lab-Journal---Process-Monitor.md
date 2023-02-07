@@ -1,0 +1,1 @@
+In this Lab I learned how to fined where the computers process can be seen for the application's that are being used at that giving time. over all it was self explanator. I only had to ask 3 questions over all. so I think I'm finally getting the hang of this class. 
