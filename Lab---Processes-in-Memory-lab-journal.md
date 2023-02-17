@@ -1,0 +1,1 @@
+In this lab I learned how the inner workings of the prosecting computer work and how it can be used to fined information. Overall this was defiantly one of the harder labs for me, for some reason.
