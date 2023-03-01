@@ -1,0 +1,3 @@
+I did this lab in class, but I can't find my copy, so I'm just going to do this. 
+
+I remember this lab being very annoying since we had to make a computer where all of the pieces worked properly together. basically, all I learned from this lab is that it is very easy to make a computer on your own once you figure out what you are doing, but the price cap was very annoying since I would be $1 or $2 above the limit, making me change everything until it all worked with the price cap. 
