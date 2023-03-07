@@ -1,0 +1,1 @@
+In this Lab, I learned different ways to yous the performance monitor. it was interesting seeing the report that it create and how it achingly looked somewhat nice of a document.
