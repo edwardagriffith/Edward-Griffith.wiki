@@ -1,0 +1,1 @@
+in This lab I learned how to download some stuff on Linux. and how to use those applications to view information on the VM
