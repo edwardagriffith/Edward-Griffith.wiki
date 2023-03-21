@@ -1,0 +1,1 @@
+In this lab, I learned the basics of networking and how to use it in the command prompt. using (tracert) followed by the location was interesting to see the path it took to get around the world.
