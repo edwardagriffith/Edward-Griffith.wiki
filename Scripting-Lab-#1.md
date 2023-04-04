@@ -1,0 +1,1 @@
+in this lab, I learned the basics of scripting and how to modify an already used skipped to do a specific task.
