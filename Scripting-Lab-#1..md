@@ -1,0 +1,1 @@
+In this lab, I learned how to use a stripped and modify it for my specific needs at said time.
