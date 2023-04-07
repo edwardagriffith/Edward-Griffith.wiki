@@ -1,0 +1,1 @@
+in this lab, I learned how to successfully download an application and run it on Linux. it was very annoying if you forget a letter.
