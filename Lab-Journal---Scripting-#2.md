@@ -1,0 +1,1 @@
+in this lab, I learned more about scripts. specifically how to make take a script and modify it to do a task. this includes making it give me the weather and having it translate my name into piglaton. 
