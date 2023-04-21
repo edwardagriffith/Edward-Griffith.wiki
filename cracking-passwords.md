@@ -1,0 +1,1 @@
+in this lab, I went to Linux and learned how to use the commands zip2joun, and john to make a hash of it until the has was the same as the password.
